@@ -1,0 +1,86 @@
+
+body {
+  margin: 0;                /* Removes default browser spacing */
+  display: flex;            /* Enables flexbox layout */
+  justify-content: center;  /* Centers horizontally */
+  align-items: center;      /* Centers vertically */
+  min-height: 100vh;        /* Makes body as tall as the screen */
+  text-align: center;       /* Centers the text and buttons inside the div */
+  
+}
+/* .firstpage{
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: darkorange;
+    position: relative;
+
+    
+}
+*{
+    background-color: black;
+    
+} */
+.commonclass{
+    color: white;
+    
+    
+}
+.button1{
+    background-color: lightgreen;
+}
+.button2{
+    background-color: lightcoral;
+}
+#celebration {
+    display: flex;
+    flex-direction: column;   /* Stack children vertically */
+    justify-content: top;  /* Center vertically */
+    align-items: center;      /* Center horizontally */
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    background-image: url("DB.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: yellow;
+}
+    
+
+.hero-text {
+    font-size: 60px;
+    font-weight: bold;
+    color:whitesmoke;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+#photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;          /* space between photos */
+    margin-top: 20px;
+    padding: 0 20px;
+}
+
+.gallery-photo {
+    width: 150px;       /* size of each photo */
+    height: 150px;
+    object-fit: cover;  /* crop images nicely */
+    border-radius: 15px; /* rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5); /* subtle shadow */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+.c1{
+    color: black;
+}
+
